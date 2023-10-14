@@ -15,6 +15,7 @@ Check the DeviceServerInputControl component in the Device Server prefab. You ca
 For the Phone scene, it's set up so you'll connect with your PC with your IP in the local network and port 5000. Once you build it for the phone and connect, you should be able to move one of the Cubes with the virtual joysticks and control the other Cube's rotation. Also, notice how you can connect more than one devices in the DeviceClient menu. If the dropdowns aren't working correctly, it's because you're in Unity 2022. Check the various controller examples in the Controllers folder to make your own or modify them however you like! 
 ![Screenshot_17](https://github.com/HeftyCoder/UnityInputTransfer/assets/135903670/319d9215-2958-4a29-8463-1a24adcaa4c4)
 
+
 # About the PhonePosition and PhoneRotation
 
 These are made to work when your phone is an AR controller. You'd have to make a new controller that reads from those inputs and pass it to the DeviceServerInputEvents. Also, you'd have to assign the AR Camera transform to the Tracked Motion field in the Device Client. If you simply want to get the rotation of the phone, it's better to use the Attitude sensor which has already been assigned.
