@@ -7,6 +7,8 @@ Make sure to install the [Input System](https://docs.unity3d.com/Packages/com.un
 The framework comes with a pre-made Input Action Asset.
 ![Screenshot_13](https://github.com/HeftyCoder/UnityInputTransfer/assets/135903670/a1d1150f-bf53-463b-87c8-2fd0f5ee32b1)
 
+# Test Scenes
+
 There are also two example scenes, one for playing inside the Unity Editor or a build, called Test Server Scene and one for building on a smartphone, called Test Client Scene. 
 
 Check the DeviceServerInputControl component in the Device Server prefab. You can add Unity events there. You can also add events in code as indicated by the MoveController.cs script. If you change the map you'll need to hit the Self Initialize on the DeviceServerInputControl's Context menu. If you do that, you'll lose all the events you have manually connected. This might be resolved in later versions.
