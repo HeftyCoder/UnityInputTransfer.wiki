@@ -1,6 +1,6 @@
 Welcome to the UnityInputTransfer wiki! This is just a simple guideline to get you started! Might update to a more thorough tutorial later!
 
-First of all, instead of downloading the project, it might be better to create a new one, preferable using Unity 2021.3 LTS (due to 2022 having minor issues with the Editor).
+First of all, instead of downloading the project, it might be better to create a new one, preferably using Unity 2021.3 LTS (due to 2022 having minor issues with the Editor).
 
 Make sure to install the [Input System](https://docs.unity3d.com/Packages/com.unity.inputsystem@1.7/manual/Installation.html) from the Package Manager. You can either download [Mirror](https://mirror-networking.com) or copy the version this project provides. Lastly, make sure to copy the Barebones and Input System Framework folders to your Assets folder.
 
